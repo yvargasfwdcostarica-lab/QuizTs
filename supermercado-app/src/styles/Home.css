@@ -1,0 +1,213 @@
+.home-container {
+  text-align: center;
+  padding: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, rgba(245, 247, 250, 0.92) 0%, rgba(195, 207, 226, 0.92) 100%),
+              url('https://images.unsplash.com/photo-1578493369836-5f17e06cda51?w=1200&q=80') center/cover;
+  background-attachment: fixed;
+  border-radius: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+.home-container h1 {
+  font-size: 48px;
+  color: #C9B5D8;
+  margin-bottom: 20px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.home-container p {
+  font-size: 20px;
+  color: #A89BA8;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.products-section {
+  margin-top: 60px;
+}
+
+.products-section h2 {
+  font-size: 36px;
+  color: #C9B5D8;
+  margin-bottom: 40px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.product-card {
+  background: linear-gradient(135deg, #F5EFF8 0%, #EDF3F7 100%);
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(201, 181, 216, 0.15);
+  transition: all 0.3s ease;
+  border: 2px solid #E8D4F0;
+}
+
+.product-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.product-card h3 {
+  font-size: 24px;
+  color: #C9B5D8;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.product-price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #A8D8A8;
+  margin-bottom: 20px;
+}
+
+.add-to-cart-btn {
+  background: linear-gradient(135deg, #F5C6D8 0%, #F0A9C2 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.add-to-cart-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(245, 198, 216, 0.4);
+  background: linear-gradient(135deg, #F0A9C2 0%, #EB8FB2 100%);
+}
+
+/* Admin Access Section Styles */
+.admin-access-section {
+  margin: 30px 0;
+  padding: 20px;
+  background: linear-gradient(135deg, #F5EFF8 0%, #F5E6F0 100%);
+  border-radius: 15px;
+  border: 2px solid #E8D4F0;
+}
+
+.admin-toggle-btn {
+  background: linear-gradient(135deg, #F5C6D8 0%, #F0A9C2 100%);
+  color: #8B6B7F;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 15px;
+}
+
+.admin-toggle-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(245, 198, 216, 0.4);
+  background: linear-gradient(135deg, #F0A9C2 0%, #EB8FB2 100%);
+}
+
+.admin-login-form {
+  background: linear-gradient(135deg, #FFF9FB 0%, #F5F0FA 100%);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(232, 212, 240, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.admin-login-form h3 {
+  color: #C9B5D8;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.admin-login-form form {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.admin-login-form input {
+  padding: 12px;
+  border: 2px solid #E8D4F0;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  background-color: #FFFBFD;
+}
+
+.admin-login-form input:focus {
+  outline: none;
+  border-color: #F5C6D8;
+  box-shadow: 0 0 10px rgba(245, 198, 216, 0.3);
+  background-color: rgba(245, 198, 216, 0.08);
+}
+
+.admin-login-btn {
+  background: linear-gradient(135deg, #F5C6D8 0%, #F0A9C2 100%);
+  color: #8B6B7F;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.admin-login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(245, 198, 216, 0.4);
+  background: linear-gradient(135deg, #F0A9C2 0%, #EB8FB2 100%);
+}
+
+/* Admin Register Link Styles */
+.admin-register-link {
+  text-align: center;
+  color: #8B9EBF;
+  font-size: 14px;
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.register-link {
+  color: #F5C6D8;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: all 0.3s ease;
+  padding: 5px 0;
+}
+
+.register-link:hover {
+  color: #EB8FB2;
+  text-decoration: none;
+  transform: translateX(2px);
+}

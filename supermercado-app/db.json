@@ -1,0 +1,294 @@
+{
+  "users": [
+    {
+      "id": "73b4",
+      "name": "Pepe",
+      "email": "pepe@pepe.pepe",
+      "password": "123456",
+      "role": "cliente"
+    },
+    {
+      "id": "8df8",
+      "name": "Juan",
+      "email": "juan@juan.juan",
+      "password": "123456789",
+      "role": "admin"
+    },
+    {
+      "id": "f389",
+      "name": "Ronny Jefe",
+      "email": "rasf0202@gmail.com",
+      "password": "jefe123",
+      "role": "admin"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Arroz",
+      "price": 1500
+    },
+    {
+      "id": "2",
+      "name": "Leche",
+      "price": 900
+    },
+    {
+      "id": "3",
+      "name": "Pan",
+      "price": 800
+    },
+    {
+      "id": "4",
+      "name": "Huevos 15u",
+      "price": 1500
+    },
+    {
+      "id": "2aac",
+      "name": "Cereal",
+      "price": 1300
+    },
+    {
+      "id": "a1ca",
+      "name": "Cafe",
+      "price": 2000
+    },
+    {
+      "id": "5db9",
+      "name": "mantequilla",
+      "price": 350
+    },
+    {
+      "id": "07a1",
+      "name": "Queso",
+      "price": 2000
+    }
+  ],
+  "orders": [
+    {
+      "id": "606a",
+      "items": [
+        {
+          "id": "1",
+          "name": "Arroz",
+          "price": 1500,
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "Pan",
+          "price": 800,
+          "quantity": 1
+        },
+        {
+          "id": "4",
+          "name": "Huevos",
+          "price": 1500,
+          "quantity": 2
+        }
+      ],
+      "total": 5300,
+      "shipping": "envio",
+      "payment": "tarjeta",
+      "date": "2026-03-06T19:38:27.386Z"
+    },
+    {
+      "id": "0fe4",
+      "items": [
+        {
+          "id": "4",
+          "name": "Huevos",
+          "price": 1500,
+          "quantity": 2
+        },
+        {
+          "id": "2",
+          "name": "Leche",
+          "price": 900,
+          "quantity": 2
+        },
+        {
+          "id": "3",
+          "name": "Pan",
+          "price": 800,
+          "quantity": 1
+        }
+      ],
+      "total": 5600,
+      "shipping": "recoger",
+      "address": null,
+      "payment": "tarjeta",
+      "date": "2026-03-06T19:44:10.069Z"
+    },
+    {
+      "id": "8fd1",
+      "items": [
+        {
+          "id": "1",
+          "name": "Arroz",
+          "price": 1500,
+          "quantity": 1
+        },
+        {
+          "id": "4",
+          "name": "Huevos",
+          "price": 1500,
+          "quantity": 1
+        }
+      ],
+      "total": 3000,
+      "shipping": "envio",
+      "address": "San José, calle 8",
+      "payment": "tarjeta",
+      "date": "2026-03-06T19:46:55.381Z"
+    },
+    {
+      "id": "f68b",
+      "items": [
+        {
+          "id": "1",
+          "name": "Arroz",
+          "price": 1500,
+          "quantity": 1
+        }
+      ],
+      "total": 1500,
+      "shipping": "recoger",
+      "address": null,
+      "payment": "tarjeta",
+      "date": "2026-03-06T19:49:23.092Z"
+    },
+    {
+      "id": "c151",
+      "items": [
+        {
+          "id": "2",
+          "name": "Leche",
+          "price": 900,
+          "quantity": 1
+        }
+      ],
+      "total": 900,
+      "shipping": "recoger",
+      "address": null,
+      "payment": "efectivo",
+      "date": "2026-03-06T19:49:56.435Z"
+    },
+    {
+      "id": "3c04",
+      "userId": null,
+      "items": [
+        {
+          "id": "2",
+          "name": "Leche",
+          "price": 900,
+          "quantity": 2
+        },
+        {
+          "id": "4",
+          "name": "Huevos",
+          "price": 1500,
+          "quantity": 2
+        }
+      ],
+      "total": 4800,
+      "shipping": "envio",
+      "address": "calle 5, Aurora ",
+      "payment": "efectivo",
+      "date": "2026-03-08T15:20:20.531Z"
+    },
+    {
+      "id": "d47a",
+      "userId": "73b4",
+      "items": [
+        {
+          "id": "1",
+          "name": "Arroz",
+          "price": 1500,
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "Pan",
+          "price": 800,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Leche",
+          "price": 900,
+          "quantity": 1
+        }
+      ],
+      "total": 3200,
+      "shipping": "recoger",
+      "address": null,
+      "payment": "tarjeta",
+      "date": "2026-03-08T19:20:35.435Z"
+    },
+    {
+      "id": "4bba",
+      "userId": "73b4",
+      "items": [
+        {
+          "id": "1",
+          "name": "Arroz",
+          "price": 1500,
+          "quantity": 1
+        }
+      ],
+      "total": 1500,
+      "shipping": "recoger",
+      "address": null,
+      "payment": "tarjeta",
+      "date": "2026-03-08T19:25:01.747Z"
+    },
+    {
+      "id": "f8a8",
+      "userId": null,
+      "items": [
+        {
+          "id": "2",
+          "name": "Leche",
+          "price": 900,
+          "quantity": 2
+        },
+        {
+          "id": "3",
+          "name": "Pan",
+          "price": 800,
+          "quantity": 2
+        },
+        {
+          "id": "4",
+          "name": "Huevos 15u",
+          "price": 1500,
+          "quantity": 30
+        }
+      ],
+      "total": 48400,
+      "shipping": "envio",
+      "address": "mi casa",
+      "payment": "efectivo",
+      "date": "2026-03-09T16:14:19.571Z"
+    },
+    {
+      "id": "eefd",
+      "userId": null,
+      "items": [
+        {
+          "id": "2",
+          "name": "Leche",
+          "price": 900,
+          "quantity": 1
+        }
+      ],
+      "total": 900,
+      "shipping": "envio",
+      "address": "hola",
+      "payment": "efectivo",
+      "date": "2026-03-09T16:16:13.811Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

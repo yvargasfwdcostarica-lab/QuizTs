@@ -1,0 +1,266 @@
+.admin-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+.admin-container h2 {
+  margin-bottom: 40px;
+  color: #C9B5D8;
+  font-size: 36px;
+  font-weight: 600;
+  text-align: center;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.admin-container h3 {
+  margin-bottom: 25px;
+  color: #C9B5D8;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.add-product-form {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(189, 195, 199, 0.3);
+}
+
+.add-product-form input {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 2px solid #E8D4F0;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.add-product-form input:focus {
+  outline: none;
+  border-color: #C9B5D8;
+  box-shadow: 0 0 0 3px rgba(201, 181, 216, 0.1);
+  background: white;
+}
+
+.add-product-form button {
+  background: linear-gradient(135deg, #F5C6D8 0%, #F0A9C2 100%);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(245, 198, 216, 0.3);
+}
+
+.add-product-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(245, 198, 216, 0.4);
+}
+
+.products-list {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(189, 195, 199, 0.3);
+}
+
+.product-card {
+  background: rgba(139, 158, 191, 0.08);
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+  border: 2px solid #E8D4F0;
+}
+
+.product-card:hover {
+  transform: translateY(-2px);
+  background: rgba(139, 158, 191, 0.12);
+  box-shadow: 0 4px 15px rgba(201, 181, 216, 0.2);
+}
+
+.product-card span {
+  font-size: 18px;
+  font-weight: 500;
+  color: #C9B5D8;
+}
+
+.product-card button {
+  background: linear-gradient(135deg, #C8D4D8 0%, #A89BA8 100%);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(168, 155, 168, 0.3);
+}
+
+.product-card button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(168, 155, 168, 0.4);
+}
+
+.add-user-form {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(189, 195, 199, 0.3);
+}
+
+.add-user-form input,
+.add-user-form select {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 2px solid #E8D4F0;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.add-user-form input:focus,
+.add-user-form select:focus {
+  outline: none;
+  border-color: #C9B5D8;
+  box-shadow: 0 0 0 3px rgba(201, 181, 216, 0.1);
+  background: white;
+}
+
+.add-user-form button {
+  background: linear-gradient(135deg, #F5C6D8 0%, #F0A9C2 100%);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(245, 198, 216, 0.3);
+  margin-right: 10px;
+}
+
+.add-user-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(245, 198, 216, 0.4);
+}
+
+.users-list {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(189, 195, 199, 0.3);
+}
+
+.user-card {
+  background: rgba(139, 158, 191, 0.08);
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+  border: 2px solid #E8D4F0;
+}
+
+.user-card:hover {
+  transform: translateY(-2px);
+  background: rgba(139, 158, 191, 0.12);
+  box-shadow: 0 4px 15px rgba(201, 181, 216, 0.2);
+}
+
+.user-card span {
+  font-size: 18px;
+  font-weight: 500;
+  color: #C9B5D8;
+}
+
+.user-card button {
+  background: linear-gradient(135deg, #C8D4D8 0%, #A89BA8 100%);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(168, 155, 168, 0.3);
+  margin-left: 10px;
+}
+
+.user-card button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(168, 155, 168, 0.4);
+}
+
+.orders-list {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(189, 195, 199, 0.3);
+  margin-top: 40px;
+}
+
+.order-card {
+  background: rgba(139, 158, 191, 0.08);
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  border: 2px solid #E8D4F0;
+}
+
+.order-card span {
+  font-size: 18px;
+  font-weight: 500;
+  color: #C9B5D8;
+}
+
+.order-card details {
+  margin-top: 10px;
+}
+
+.order-card ul {
+  list-style: disc inside;
+  margin: 5px 0 0 0;
+  padding: 0;
+}
+
+.order-card li {
+  color: #A89BA8;
+}

@@ -1,0 +1,78 @@
+.profile-container {
+  max-width: 600px;
+  margin: 80px auto;
+  padding: 40px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(189, 195, 199, 0.3);
+}
+
+.profile-container h2 {
+  margin-bottom: 30px;
+  color: #C9B5D8;
+  font-size: 32px;
+  font-weight: 600;
+  text-align: center;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.profile-container p {
+  font-size: 20px;
+  margin-bottom: 15px;
+  padding: 15px;
+  background: rgba(139, 158, 191, 0.08);
+  border-radius: 12px;
+  border-left: 4px solid #C9B5D8;
+  transition: all 0.3s ease;
+}
+
+.profile-container p:hover {
+  transform: translateX(5px);
+  background: rgba(139, 158, 191, 0.12);
+}
+
+.user-orders {
+  margin-top: 30px;
+}
+
+.order-card {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid #E8D4F0;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(201, 181, 216, 0.15);
+}
+
+.order-card span {
+  display: block;
+  font-weight: 500;
+  color: #C9B5D8;
+  margin-bottom: 5px;
+}
+
+.order-card details {
+  margin-top: 10px;
+}
+
+.order-card ul {
+  list-style: disc inside;
+  margin: 0;
+  padding: 0;
+}
+
+.order-card li {
+  color: #A89BA8;
+}
+
+.payment-group {
+  margin-bottom: 25px;
+}
+
+.payment-group h4 {
+  color: #A8D8A8;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
